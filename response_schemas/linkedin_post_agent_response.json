@@ -1,0 +1,24 @@
+{
+  "agent_name": "LinkedIn Post Agent",
+  "agent_id": "699a4240806e906f9a18ace1",
+  "description": "Creates an engaging LinkedIn post derived from the blog article, optimized for engagement with hooks, hashtags, and CTAs",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "post_text": "string",
+    "hook": "string",
+    "hashtags": ["string"],
+    "cta": "string",
+    "character_count": "number",
+    "engagement_tips": ["string"]
+  },
+  "example_response": {
+    "post_text": "sample string",
+    "hook": "sample string",
+    "hashtags": ["sample string"],
+    "cta": "sample string",
+    "character_count": 0,
+    "engagement_tips": ["sample string"]
+  }
+}

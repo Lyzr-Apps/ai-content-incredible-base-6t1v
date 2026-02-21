@@ -1,0 +1,24 @@
+{
+  "agent_name": "Topic Research Agent",
+  "agent_id": "699a423f30701b2ab68f9c1d",
+  "description": "Researches trending topics, competitor content gaps, and SEO keyword opportunities relevant to the user's brief",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "trending_topics": ["string"],
+    "primary_keywords": [{"keyword": "string", "search_volume": "string"}],
+    "secondary_keywords": ["string"],
+    "content_angle": "string",
+    "competitor_gaps": ["string"],
+    "trend_summary": "string"
+  },
+  "example_response": {
+    "trending_topics": ["sample string"],
+    "primary_keywords": [{"keyword": "sample string", "search_volume": "sample string"}],
+    "secondary_keywords": ["sample string"],
+    "content_angle": "sample string",
+    "competitor_gaps": ["sample string"],
+    "trend_summary": "sample string"
+  }
+}

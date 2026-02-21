@@ -1,0 +1,24 @@
+{
+  "agents": {
+    "topic_research_agent": {
+      "id": "699a423f30701b2ab68f9c1d",
+      "name": "Topic Research Agent"
+    },
+    "blog_writer_agent": {
+      "id": "699a42402248bbbc86582b38",
+      "name": "Blog Writer Agent"
+    },
+    "linkedin_post_agent": {
+      "id": "699a4240806e906f9a18ace1",
+      "name": "LinkedIn Post Agent"
+    },
+    "content_orchestrator_manager": {
+      "id": "699a42630b1942700968a9b7",
+      "name": "Content Orchestrator Manager"
+    },
+    "content_delivery_agent": {
+      "id": "699a4276bade9b14a87bd601",
+      "name": "Content Delivery Agent"
+    }
+  }
+}

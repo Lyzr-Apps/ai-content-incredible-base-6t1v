@@ -1,0 +1,26 @@
+{
+  "agent_name": "Blog Writer Agent",
+  "agent_id": "699a42402248bbbc86582b38",
+  "description": "Drafts a complete SEO-optimized blog article including title, headers, meta description, target keywords, and structured body content",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "title": "string",
+    "meta_description": "string",
+    "target_keywords": ["string"],
+    "headers": [{"level": "string", "text": "string"}],
+    "body_content": "string",
+    "word_count": "number",
+    "readability_score": "string"
+  },
+  "example_response": {
+    "title": "sample string",
+    "meta_description": "sample string",
+    "target_keywords": ["sample string"],
+    "headers": [{"level": "sample string", "text": "sample string"}],
+    "body_content": "sample string",
+    "word_count": 0,
+    "readability_score": "sample string"
+  }
+}

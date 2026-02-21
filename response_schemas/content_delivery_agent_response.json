@@ -1,0 +1,24 @@
+{
+  "agent_name": "Content Delivery Agent",
+  "agent_id": "699a4276bade9b14a87bd601",
+  "description": "Sends approved content to the specified Slack channel and Gmail recipient after user reviews and approves the generated content package",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "gmail_status": "string",
+    "slack_status": "string",
+    "gmail_recipient": "string",
+    "slack_channel": "string",
+    "delivery_timestamp": "string",
+    "error_details": "string"
+  },
+  "example_response": {
+    "gmail_status": "sample string",
+    "slack_status": "sample string",
+    "gmail_recipient": "sample string",
+    "slack_channel": "sample string",
+    "delivery_timestamp": "sample string",
+    "error_details": "sample string"
+  }
+}

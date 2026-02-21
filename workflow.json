@@ -1,0 +1,61 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "Content Brief",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "manager_agent",
+        "type": "Agent",
+        "label": "Content Orchestrator Manager",
+        "nodeCategory": "agent",
+        "agent_id": "699a42630b1942700968a9b7"
+      },
+      {
+        "id": "topic_research_agent",
+        "type": "Agent",
+        "label": "Topic Research Agent",
+        "nodeCategory": "agent",
+        "agent_id": "699a423f30701b2ab68f9c1d"
+      },
+      {
+        "id": "blog_writer_agent",
+        "type": "Agent",
+        "label": "Blog Writer Agent",
+        "nodeCategory": "agent",
+        "agent_id": "699a42402248bbbc86582b38"
+      },
+      {
+        "id": "linkedin_post_agent",
+        "type": "Agent",
+        "label": "LinkedIn Post Agent",
+        "nodeCategory": "agent",
+        "agent_id": "699a4240806e906f9a18ace1"
+      },
+      {
+        "id": "delivery_agent",
+        "type": "Agent",
+        "label": "Content Delivery Agent",
+        "nodeCategory": "agent",
+        "agent_id": "699a4276bade9b14a87bd601"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Delivered Content",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      { "source": "input_node", "target": "manager_agent" },
+      { "source": "manager_agent", "target": "topic_research_agent" },
+      { "source": "manager_agent", "target": "blog_writer_agent" },
+      { "source": "manager_agent", "target": "linkedin_post_agent" },
+      { "source": "manager_agent", "target": "delivery_agent" },
+      { "source": "delivery_agent", "target": "output_node" }
+    ]
+  }
+}
